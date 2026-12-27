@@ -309,3 +309,7 @@ After changing deployment credentials:
 ### Local `.env` is not loaded
 
 PRGuard loads `.env` from the working directory specified in `backend/app/config.py`. Run Uvicorn from `backend/` or ensure the environment variables are exported.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
